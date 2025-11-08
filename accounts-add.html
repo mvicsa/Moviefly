@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Moviefly</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600;700;800;900&display=swap">
+    <link rel="stylesheet" href="css/vendor/fontawesome.min.css" />
+    <link rel="stylesheet" href="css/vendor/bootstrap.min.css" />
+    <link rel="stylesheet" href="css/vendor/owl.carousel.min.css" />
+    <link rel="stylesheet" href="css/vendor/owl.theme.default.min.css" />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <!-- Start Account -->
+    <div class="account edit">
+      <!-- Start Navbar -->
+      <nav class="nav-bar">
+        <div class="row align-items-center h-100">
+          <div class="col-auto">
+            <div class="logo">
+              <img src="img/logo.svg" alt="Moviefly" />
+            </div>
+          </div>
+        </div>
+      </nav>
+      <!-- End Navbar -->
+      <!-- Start Account Select -->
+      <div class="account-select">
+        <!-- Start Account Select Header -->
+        <div class="account-select-header">
+          <!-- Start Account Select Title -->
+          <p class="account-select-title">Add Profile</p>
+          <!-- End Account Select Title -->
+        </div>
+        <!-- Start Account Select Header -->
+        <!-- Start Account Select Body -->
+        <div class="account-select-body">
+          <!-- Start Profile Edit -->
+          <div class="profile-edit">
+            <div class="profile-edit-content">
+              <div class="profile-edit-left">
+                <!-- Start Profile Edit IMG -->
+                <div class="profile-edit-img">
+                  <img src="https://placehold.co/200x200" alt="user" />
+                  <div class="overlay">
+                    <form action="">
+                      <input id="uploadPhoto" type="file" hidden />
+                      <label for="uploadPhoto"><i class="fas fa-camera"></i></label>
+                    </form>
+                  </div>
+                </div>
+                <!-- End Profile Edit IMG -->
+              </div>
+              <div class="profile-edit-right">
+                <form id="profileAdd">
+                  <!-- Start Profile Edit Section -->
+                  <div class="profile-edit-section p-0">
+                    <input type="text" value="Mohamed" class="form-input" placeholder="Name" />
+                    <div class="profile-edit-row">
+                      <label class="form-label">Maturity Settings:</label>
+                      <select class="form-select w-auto">
+                        <option>Kids</option>
+                      </select>
+                    </div>
+                  </div>
+                  <!-- End Profile Edit Section -->
+                </form>
+              </div>
+            </div>
+          </div>
+          <!-- End Profile Edit -->
+        </div>
+        <!-- Start Account Select Body -->
+        <div class="account-actions d-flex flex-wrap">
+          <button class="btn btn-primary me-3" form="profileAdd">Continue</button>
+          <a class="btn btn-outline-primary me-3" href="#">Cancel</a>
+        </div>
+      </div>
+      <!-- End Account Select -->
+    </div>
+    <!-- End Account -->
+    <script src="js/vendor/jquery-3.6.0.min.js"></script>
+    <script src="js/vendor/bootstrap.bundle.min.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>
